@@ -80,7 +80,7 @@ This ecosystem incorporates strict guardrails to prevent typical issues that ari
 
 ## 👨‍💻 Created By
 
-This structured framework was designed and implemented by:
+This repository was designed and implemented by:
 
 ### **Hamza Yameen**
 *Senior Software Engineer & Product Builder*
