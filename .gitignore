@@ -1,0 +1,55 @@
+# ── Environment Variables ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.staging
+.env.production
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.eggs/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+*.pyc
+
+# ── Node.js ──────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+.pnpm-debug.log*
+dist/
+.next/
+.nuxt/
+.output/
+.cache/
+
+# ── IDEs & Editors ───────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Secrets & Keys ───────────────────────────────────────────────────────────
+*.pem
+*.key
+*.p12
+secrets.json
+credentials.json
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/

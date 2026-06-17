@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker:*)",
+      "Bash(kubectl:*)",
+      "Bash(ssh:*)"
+    ],
+    "deny": []
+  },
+  "env": {
+    "DATABASE_URL": "postgresql://localhost:5432/mydb_dev",
+    "REDIS_URL": "redis://localhost:6379",
+    "LOG_LEVEL": "debug"
+  },
+  "notes": "This file is machine-specific and should NOT be committed to git. Add to .gitignore."
+}
