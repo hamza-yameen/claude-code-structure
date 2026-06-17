@@ -83,7 +83,7 @@ This ecosystem incorporates strict guardrails to prevent typical issues that ari
 This repository was designed and implemented by:
 
 ### **Hamza Yameen**
-*Senior Software Engineer & Product Builder*
+*Senior Software Engineer*
 
 *   **Portfolio:** [hamzayameen.com](https://hamzayameen.com)
 *   **LinkedIn:** [in/hamza-yameen](https://www.linkedin.com/in/hamza-yameen/)

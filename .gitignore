@@ -1,9 +1,5 @@
 # ── Environment Variables ────────────────────────────────────────────────────
-.env
-.env.local
 .env.*.local
-.env.staging
-.env.production
 
 # ── Python ───────────────────────────────────────────────────────────────────
 __pycache__/
@@ -36,7 +32,6 @@ dist/
 .cache/
 
 # ── IDEs & Editors ───────────────────────────────────────────────────────────
-.vscode/settings.json
 .idea/
 *.swp
 *.swo
@@ -53,3 +48,4 @@ credentials.json
 # ── Logs ─────────────────────────────────────────────────────────────────────
 *.log
 logs/
+config.bat
